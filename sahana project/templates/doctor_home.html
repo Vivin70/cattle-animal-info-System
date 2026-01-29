@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/logout">Logout</a>
+</div>
+
+<h2>Booked Appointments</h2>
+
+<table>
+    <tr>
+        <th>Farmer</th>
+        <th>Date</th>
+        <th>Time</th>
+    </tr>
+    {% for a in data %}
+    <tr>
+        <td>{{a.name}}</td>
+        <td>{{a.appointment_date}}</td>
+        <td>{{a.appointment_time}}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>

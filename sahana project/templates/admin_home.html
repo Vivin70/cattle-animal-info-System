@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/logout">Logout</a>
+</div>
+
+<h2>All Users</h2>
+<table>
+<tr><th>Name</th><th>Email</th><th>Role</th></tr>
+{% for u in users %}
+<tr>
+<td>{{u.name}}</td>
+<td>{{u.email}}</td>
+<td>{{u.role}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<h2>Appointments</h2>
+<table>
+<tr><th>Farmer</th><th>Doctor</th><th>Date</th><th>Time</th></tr>
+{% for a in appointments %}
+<tr>
+<td>{{a.farmer}}</td>
+<td>{{a.doctor}}</td>
+<td>{{a.appointment_date}}</td>
+<td>{{a.appointment_time}}</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>

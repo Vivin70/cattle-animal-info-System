@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Prediction</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/main.js"></script>
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/farmer">Home</a>
+    <a href="/logout">Logout</a>
+</div>
+
+<div class="container">
+    <h2>Animal Disease Prediction</h2>
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="image" onchange="previewImage(event)">
+        <img id="preview" style="display:none;width:100%;margin-top:10px;">
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+    <p><b>Result:</b> {{ result }}</p>
+    {% endif %}
+</div>
+
+</body>
+</html>
